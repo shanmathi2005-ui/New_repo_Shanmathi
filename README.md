@@ -1,9 +1,13 @@
-Application of GitHub:
+Testing Ruleset With New Branch
 
-- Store and manage your code online
-- Track every change with version control
-- Collaborate with team in real-time
-- Showcase projects to recruiters
-- Host websites free with GitHub Pages
-- Manage tasks with Issues & Projects
-- Safe backup - never lose your code
+
+Ruleset testing checks if branch protection is working before applying to main branch.
+
+- Create a new branch named test-ruleset
+- Make a small change in any file and commit it
+- Try to push the branch to GitHub
+- Check if GitHub blocks direct push or asks for Pull Request
+- Create a Pull Request from test-ruleset to main
+- Check if approval is required
+
+If Pull Request is required, your ruleset is working successfully.
